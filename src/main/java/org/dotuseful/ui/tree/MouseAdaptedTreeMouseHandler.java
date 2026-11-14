@@ -71,7 +71,9 @@ public class MouseAdaptedTreeMouseHandler extends MouseAdapter {
 	 * (non-Javadoc)
 	 * 
 	 * @see java.awt.event.MouseListener#mouseClicked(java.awt.event.MouseEvent)
-	 */
+	 
+ * @param e the e
+ */
 	public void mouseClicked(MouseEvent e) {
 		MouseListener node = getNode(e);
 		if (node != null) {
@@ -79,6 +81,11 @@ public class MouseAdaptedTreeMouseHandler extends MouseAdapter {
 		}
 	}
 
+	/**
+	 * Performs the {@code mousePressed} operation.
+	 *
+	 * @param e the e
+	 */
 	public void mousePressed(MouseEvent e) {
 		MouseListener node = getNode(e);
 		if (node != null) {
@@ -86,6 +93,11 @@ public class MouseAdaptedTreeMouseHandler extends MouseAdapter {
 		}
 	}
 
+	/**
+	 * Performs the {@code mouseReleased} operation.
+	 *
+	 * @param e the e
+	 */
 	public void mouseReleased(MouseEvent e) {
 		MouseListener node = getNode(e);
 		if (node != null) {
@@ -112,7 +124,19 @@ public class MouseAdaptedTreeMouseHandler extends MouseAdapter {
 		}
 	}
 
+	/**
+	 * Returns the result of {@code getTree}.
+	 *
+	 * @param e the e
+	 * @return the result
+	 */
 	protected JTree getTree(MouseEvent e) {
 		return (JTree) (e.getSource());
 	}
+
+    /**
+     * Creates a new instance.
+     */
+    public MouseAdaptedTreeMouseHandler() {
+    }
 }

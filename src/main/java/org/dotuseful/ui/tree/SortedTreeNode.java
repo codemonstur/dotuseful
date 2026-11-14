@@ -195,6 +195,8 @@ public class SortedTreeNode extends AutomatedTreeNode {
 
 	/**
 	 * The node need to re-sort its changed children.
+	 
+	 * @param e the e
 	 */
 	public void treeNodesChanged(TreeModelEvent e) {
 		super.treeNodesChanged(e);
@@ -205,6 +207,8 @@ public class SortedTreeNode extends AutomatedTreeNode {
 
 	/**
 	 * The node need to re-sort its changed children.
+	 
+	 * @param e the e
 	 */
 	public void treeStructureChanged(TreeModelEvent e) {
 		super.treeStructureChanged(e);
@@ -216,6 +220,8 @@ public class SortedTreeNode extends AutomatedTreeNode {
 	/**
 	 * Keeps children in sorted order by removing given children and adding them
 	 * back.
+	 
+	 * @param changedChildren the changed children
 	 */
 	protected void sortChildren(Object[] changedChildren) {
 		int cCount = changedChildren.length;

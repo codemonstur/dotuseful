@@ -201,6 +201,8 @@ public class AutomatedTreeNode extends DefaultMutableTreeNode implements
 	 * Example: the name of a file has changed, but it is in the same location
 	 * in the file system.
 	 * </p>
+	 
+	 * @param e the e
 	 */
 	public void treeNodesChanged(TreeModelEvent e) {
 		fireTreeNodesChanged(e.getSource(), e.getPath(), e.getChildIndices(), e
@@ -211,6 +213,8 @@ public class AutomatedTreeNode extends DefaultMutableTreeNode implements
 	 * <p>
 	 * Invoked after nodes have been inserted into the tree.
 	 * </p>
+	 
+	 * @param e the e
 	 */
 	public void treeNodesInserted(TreeModelEvent e) {
 		fireTreeNodesInserted(e.getSource(), e.getPath(), e.getChildIndices(),
@@ -222,6 +226,8 @@ public class AutomatedTreeNode extends DefaultMutableTreeNode implements
 	 * subtree is removed from the tree, this method may only be invoked once
 	 * for the root of the removed subtree, not once for each individual set of
 	 * siblings removed.
+	 
+	 * @param e the e
 	 */
 	public void treeNodesRemoved(TreeModelEvent e) {
 		fireTreeNodesRemoved(e.getSource(), e.getPath(), e.getChildIndices(), e
@@ -233,6 +239,8 @@ public class AutomatedTreeNode extends DefaultMutableTreeNode implements
 	 * node down. If the path returned by e.getPath() is of length one and the
 	 * first element does not identify the current root node the first element
 	 * should become the new root of the tree.
+	 
+	 * @param e the e
 	 */
 	public void treeStructureChanged(TreeModelEvent e) {
 		fireTreeStructureChanged(e.getSource(), e.getPath(), e
@@ -266,6 +274,8 @@ public class AutomatedTreeNode extends DefaultMutableTreeNode implements
 	 * This method invoked after you've inserted some AutomatedTreeNodes into
 	 * node. childIndices should be the index of the new elements and must be
 	 * sorted in ascending order.
+	 
+	 * @param childIndices the child indices
 	 */
 	protected void nodesWereInserted(int[] childIndices) {
 		if (listenerList != null && childIndices != null
@@ -283,6 +293,9 @@ public class AutomatedTreeNode extends DefaultMutableTreeNode implements
 	 * node. childIndices should be the index of the removed elements and must
 	 * be sorted in ascending order. And removedChildren should be the array of
 	 * the children objects that were removed.
+	 
+	 * @param childIndices the child indices
+	 * @param removedChildren the removed children
 	 */
 	protected void nodesWereRemoved(int[] childIndices, Object[] removedChildren) {
 		if (childIndices != null) {

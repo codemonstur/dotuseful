@@ -98,6 +98,8 @@ public class AutomatedTreeModel extends DefaultTreeModel implements
 	/**
 	 * Sets the root to <code>root</code>. A null <code>root</code> implies
 	 * the tree is to display nothing, and is legal.
+	 
+	 * @param root the new value
 	 */
 	public void setRoot(TreeNode root) {
 		AutomatedTreeNode oldRoot = (AutomatedTreeNode) getRoot();
@@ -116,6 +118,8 @@ public class AutomatedTreeModel extends DefaultTreeModel implements
 	 * arrays, but other attributes have changed and may affect presentation.
 	 * Example: the name of a file has changed, but it is in the same location
 	 * in the file system.
+	 
+	 * @param e the e
 	 */
 	public void treeNodesChanged(TreeModelEvent e) {
 		fireTreeNodesChanged(e.getSource(), e.getPath(), e.getChildIndices(), e
@@ -124,6 +128,8 @@ public class AutomatedTreeModel extends DefaultTreeModel implements
 
 	/**
 	 * Invoked after nodes have been inserted into the tree.
+	 
+	 * @param e the e
 	 */
 	public void treeNodesInserted(TreeModelEvent e) {
 		fireTreeNodesInserted(e.getSource(), e.getPath(), e.getChildIndices(),
@@ -135,6 +141,8 @@ public class AutomatedTreeModel extends DefaultTreeModel implements
 	 * subtree is removed from the tree, this method may only be invoked once
 	 * for the root of the removed subtree, not once for each individual set of
 	 * siblings removed.
+	 
+	 * @param e the e
 	 */
 	public void treeNodesRemoved(TreeModelEvent e) {
 		fireTreeNodesRemoved(e.getSource(), e.getPath(), e.getChildIndices(), e
@@ -146,6 +154,8 @@ public class AutomatedTreeModel extends DefaultTreeModel implements
 	 * node down. If the path returned by e.getPath() is of length one and the
 	 * first element does not identify the current root node the first element
 	 * should become the new root of the tree.
+	 
+	 * @param e the e
 	 */
 	public void treeStructureChanged(TreeModelEvent e) {
 		fireTreeStructureChanged(e.getSource(), e.getPath(), e
